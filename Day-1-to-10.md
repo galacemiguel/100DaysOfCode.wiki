@@ -2,3 +2,8 @@
 For the first day, I begun the [LeetCode Binary Tree Module](https://leetcode.com/explore/learn/card/data-structure-tree/134/traverse-a-tree/). The first problem was a [Preorder Traversal of a binary tree](https://leetcode.com/explore/learn/card/data-structure-tree/134/traverse-a-tree/928/), which they recommended be solved iteratively.
 
 To warm myself up on the first day – and because I haven't done this type of thing in ages – I worked on a recursive solution first (tomorrow will be my iterative solution). The start was a bit rocky, but I managed to find the solution after a short while. I feel I might benefit from getting into n-back training again to improve my short-term memory.
+
+### Day 2
+Today was definitely a bit more challenging because my family has been in transit to Rome – so maybe starting this whole thing the day before our vacation to Europe wasn't a good idea – but I managed to complete this day regardless!
+
+Still worked on the same problem, but with an iterative solution this time, which was definitely longer yet apparently faster than the recursive one. My familiarity with the problem might have made it easier, but sitting down to visualize the problem and look at binary trees while I thought up my solution definitely helped. It definitely helped as well to have been familiar with stacks and queues for this one.
