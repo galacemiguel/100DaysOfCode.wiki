@@ -7,3 +7,8 @@ To warm myself up on the first day – and because I haven't done this type of t
 Today was definitely a bit more challenging because my family has been in transit to Rome – so maybe starting this whole thing the day before our vacation to Europe wasn't a good idea – but I managed to complete this day regardless!
 
 Still worked on the same problem, but with an iterative solution this time, which was definitely longer yet apparently faster than the recursive one. My familiarity with the problem might have made it easier, but sitting down to visualize the problem and look at binary trees while I thought up my solution definitely helped. It definitely helped as well to have been familiar with stacks and queues for this one.
+
+### Day 3
+Wasn't able to complete yesterday, but I'm giving myself a pass (for now) because I'm supposed to be on vacation. Anyhow, I was able to solve the [Binary Tree Inorder Traversal problem](https://leetcode.com/problems/binary-tree-inorder-traversal/) for today.
+
+I did just the iterative solution since a recursive one would have been trivial and easily derived from my recursive solution for the last problem. Took a bit longer on this one, but I am beginning to feel more comfortable navigating trees. I struggled again at first, but staring at a sample binary tree and talking myself through my planned algorithm really helped.
