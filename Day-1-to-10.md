@@ -12,3 +12,8 @@ Still worked on the same problem, but with an iterative solution this time, whic
 Wasn't able to complete yesterday, but I'm giving myself a pass (for now) because I'm supposed to be on vacation. Anyhow, I was able to solve the [Binary Tree Inorder Traversal problem](https://leetcode.com/problems/binary-tree-inorder-traversal/) for today.
 
 I did just the iterative solution since a recursive one would have been trivial and easily derived from my recursive solution for the last problem. Took a bit longer on this one, but I am beginning to feel more comfortable navigating trees. I struggled again at first, but staring at a sample binary tree and talking myself through my planned algorithm really helped.
+
+### Day 4
+Completed the last of the depth-first search problems – this one being a [postorder traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/).
+
+The solution still followed the same general flow as the previous problems with only slightly varying conditions. Nothing much new here. I think at this point though I ought to pay equal attention to the articles that follow the problems to supplement my understanding and open my mind to different ways of approaching these kinds of problems.
