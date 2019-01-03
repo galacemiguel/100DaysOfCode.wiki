@@ -17,3 +17,8 @@ I did just the iterative solution since a recursive one would have been trivial 
 Completed the last of the depth-first search problems – this one being a [postorder traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/).
 
 The solution still followed the same general flow as the previous problems with only slightly varying conditions. Nothing much new here. I think at this point though I ought to pay equal attention to the articles that follow the problems to supplement my understanding and open my mind to different ways of approaching these kinds of problems.
+
+### Day 5
+This one might have been the hardest yet (though none have yet been **really** difficult); probably because this problem is already a deviation from the prior ones – [a breadth-first search](https://leetcode.com/problems/binary-tree-level-order-traversal/), rather than a depth-first search. Though none of the problems have yet really fallen outside the scope of what I've already learned, so I haven't been able to break new ground yet, but answering these are an exercise in my problem solving skills nonetheless.
+
+I still aimed for an iterative solution, which I was able to implement with a queue. (Side note that I very nearly was not able to complete today because I was already quite sleepy while answering this. I should consider completing these earlier in the day.)
