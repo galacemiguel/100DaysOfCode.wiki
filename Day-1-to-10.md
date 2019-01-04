@@ -22,3 +22,8 @@ The solution still followed the same general flow as the previous problems with 
 This one might have been the hardest yet (though none have yet been **really** difficult); probably because this problem is already a deviation from the prior ones – [a breadth-first search](https://leetcode.com/problems/binary-tree-level-order-traversal/), rather than a depth-first search. Though none of the problems have yet really fallen outside the scope of what I've already learned, so I haven't been able to break new ground yet, but answering these are an exercise in my problem solving skills nonetheless.
 
 I still aimed for an iterative solution, which I was able to implement with a queue. (Side note that I very nearly was not able to complete today because I was already quite sleepy while answering this. I should consider completing these earlier in the day.)
+
+### Day 6
+[Another binary tree problem](https://leetcode.com/problems/maximum-depth-of-binary-tree/), but this one asked for a recursive solution.
+
+Again, still fairly easy — and made easier because the answer was already written in the article describing top–down and bottom–up recursion presented before the problem. Got to an answer fairly quickly, but I found that my solution was a bit verbose compared to the faster submissions. I will try be more conscious now of writing just what is necessary.
