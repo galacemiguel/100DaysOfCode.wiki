@@ -27,3 +27,10 @@ I still aimed for an iterative solution, which I was able to implement with a qu
 [Another binary tree problem](https://leetcode.com/problems/maximum-depth-of-binary-tree/), but this one asked for a recursive solution.
 
 Again, still fairly easy — and made easier because the answer was already written in the article describing top–down and bottom–up recursion presented before the problem. Got to an answer fairly quickly, but I found that my solution was a bit verbose compared to the faster submissions. I will try be more conscious now of writing just what is necessary.
+
+### Day 7
+I am not particularly proud of how I came to my solution for [this one](https://leetcode.com/problems/symmetric-tree/). I submitted too much and too often without really thinking about the changes I made each time. Even then, I eventually settled for the easier solution than the one I wanted.
+
+That being said, the code for that was more readable than the latter, which might have outweighed any of the benefits of the latter. It all became immaterial though because the ideal solution was both more readable and more performant than both the solution I wanted and that I settled for.
+
+The issue definitely was my wanting to just get my problem for the day over with. I think it would be better for me to just forego the problems for the rest of my vacation so as not to pressure myself into completing them at the expense of learning and thinking about each problem.
