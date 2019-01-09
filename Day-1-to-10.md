@@ -34,3 +34,10 @@ I am not particularly proud of how I came to my solution for [this one](https://
 That being said, the code for that was more readable than the latter, which might have outweighed any of the benefits of the latter. It all became immaterial though because the ideal solution was both more readable and more performant than both the solution I wanted and that I settled for.
 
 The issue definitely was my wanting to just get my problem for the day over with. I think it would be better for me to just forego the problems for the rest of my vacation so as not to pressure myself into completing them at the expense of learning and thinking about each problem.
+
+### Day 8
+Back from my break. This one was definitely more fun than I remember (I had answered this before and struggled much more than I did now). I think I was able to come up with an elegant and readable solution compared to the last time — hopefully owing to how much I've grown as a developer.
+
+A couple of things: (1) I answered this in the morning, so perhaps there was not as much pressure to finish as before; (2) this being in the morning might have coincided with my being a morning lark, allowing me to solve the problem much more efficiently; (3) I might have just missed doing this, so my excitement carried me. Anyhow, my main takeaway is that I should ideally be completing these in the morning.
+
+Regarding the problem itself however, it was a simple matter of bottom–up recursion for me. Alternatively, it could have been solved iteratively with a stack.
