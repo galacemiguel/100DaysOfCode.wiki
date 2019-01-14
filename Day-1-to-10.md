@@ -41,3 +41,10 @@ Back from my break. This one was definitely more fun than I remember (I had answ
 A couple of things: (1) I answered this in the morning, so perhaps there was not as much pressure to finish as before; (2) this being in the morning might have coincided with my being a morning lark, allowing me to solve the problem much more efficiently; (3) I might have just missed doing this, so my excitement carried me. Anyhow, my main takeaway is that I should ideally be completing these in the morning.
 
 Regarding the problem itself however, it was a simple matter of bottom–up recursion for me. Alternatively, it could have been solved iteratively with a stack.
+
+### Day 9
+[Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/)
+
+So I took a (weekend) break after already having come back from my break. 😅 This is the real beginning though! Back home, back to work, and back to regular programming so I WILL be able to keep this in order now. One problem per day. Every (week) day. No breaks.
+
+Today had to have been one of my most satisfying solves. The logic of my solution was right from my first run. I was definitely off on syntax and on one edge case, but the logic is what I am practicing, and today, I ran away with it! The problem definitely stumped me at first, but again, just looking at binary trees and their corresponding in- and post-order traversals and trying to establish patterns from there was the key. Visualization is a powerful tool!
