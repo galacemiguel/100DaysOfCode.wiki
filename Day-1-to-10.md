@@ -48,3 +48,8 @@ Regarding the problem itself however, it was a simple matter of bottom–up recu
 So I took a (weekend) break after already having come back from my break. 😅 This is the real beginning though! Back home, back to work, and back to regular programming so I WILL be able to keep this in order now. One problem per day. Every (week) day. No breaks.
 
 Today had to have been one of my most satisfying solves. The logic of my solution was right from my first run. I was definitely off on syntax and on one edge case, but the logic is what I am practicing, and today, I ran away with it! The problem definitely stumped me at first, but again, just looking at binary trees and their corresponding in- and post-order traversals and trying to establish patterns from there was the key. Visualization is a powerful tool!
+
+### Day 10
+[Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)
+
+Not much to write about here. Almost the exact same problem and attacked and solved the exact same way. Tried looking over the fastest solution and made me realize I could have used a dictionary to speed things up too. The methodology of that solution was also a bit different because it allowed an avoidance of list slicing which is probably a bit more costly. Interesting stuff.
