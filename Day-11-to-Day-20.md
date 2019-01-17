@@ -1,6 +1,13 @@
 ### Day 11
-[Populating Next Right Pointers in Each Node](https://leetcode.com/explore/learn/card/data-structure-tree/133/conclusion/994/)
+[Populating Next Right Pointers in Each Node](https://leetcode.com/explore/learn/card/data-structure-tree/133/conclusion/994/) (In Progress)
 
 Today, the training wheels came off. And I definitely stumbled. I don't yet have a way to address problems I'm not able to solve within a reasonable (1.5 hours+) amount of time. It might be foolish to keep pressing as these are the type of things to frustrate you and then bring you further away from the solution.
 
 So for today, I failed to a find an answer, but will continue again tomorrow. Perhaps if within 2 days I am not able to find a solution to the same problem, I will reach for external help. But for now: to be continued.
+
+### Day 12
+[Populating Next Right Pointers in Each Node](https://leetcode.com/submissions/detail/201853553/)
+
+Funny how some time away and a loosening of thinking can bring so much clarity. I definitely overthought this one as the answer was much simpler than my initial attempted solutions.
+
+I drew a binary tree for myself and just managed to see one part of the problem I had already "figured out" differently and the answer soon followed. Not much more I can write about it than that. Didn't even require any data structure of any kind.
