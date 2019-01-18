@@ -13,7 +13,7 @@ Funny how some time away and a loosening of thinking can bring so much clarity. 
 I drew a binary tree for myself and just managed to see one part of the problem I had already "figured out" differently and the answer soon followed. Not much more I can write about it than that. Didn't even require any data structure of any kind.
 
 ### Day 13
-[Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/)
+[Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/) (In Progress)
 
 Stuck again, but that's okay.
 
