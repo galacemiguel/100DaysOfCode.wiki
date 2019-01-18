@@ -11,3 +11,10 @@ So for today, I failed to a find an answer, but will continue again tomorrow. Pe
 Funny how some time away and a loosening of thinking can bring so much clarity. I definitely overthought this one as the answer was much simpler than my initial attempted solutions.
 
 I drew a binary tree for myself and just managed to see one part of the problem I had already "figured out" differently and the answer soon followed. Not much more I can write about it than that. Didn't even require any data structure of any kind.
+
+### Day 13
+[Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/)
+
+Stuck again, but that's okay.
+
+I'm more than halfway there (37/61 test cases passed). But it might not be wise to keep pushing since it's late and I'm not in the right mind. Made use of a dictionary for the first time solving these types of problems and it got me further along. Might be another trick I'm missing.
