@@ -18,3 +18,10 @@ I drew a binary tree for myself and just managed to see one part of the problem 
 Stuck again, but that's okay.
 
 I'm more than halfway there (37/61 test cases passed). But it might not be wise to keep pushing since it's late and I'm not in the right mind. Made use of a dictionary for the first time solving these types of problems and it got me further along. Might be another trick I'm missing.
+
+### Day 14
+[Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/)
+
+Back in the game! Was forced to take a long break to (finally) put some nagging projects I had to rest. But I keep coming back to this because I fully intend to see it through! 💪
+
+I didn't end up pursuing the dictionary route. Turns out it could still just be solved with good ol' fashioned recursion and not some obscure trick as I had initially suspected. It was also just the flow of my initial logic that was off. Managed to see my error by manually running my code in my head for the test case I was failing.
