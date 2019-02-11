@@ -25,3 +25,10 @@ I'm more than halfway there (37/61 test cases passed). But it might not be wise 
 Back in the game! Was forced to take a long break to (finally) put some nagging projects I had to rest. But I keep coming back to this because I fully intend to see it through! 💪
 
 I didn't end up pursuing the dictionary route. Turns out it could still just be solved with good ol' fashioned recursion and not some obscure trick as I had initially suspected. It was also just the flow of my initial logic that was off. Managed to see my error by manually running my code in my head for the test case I was failing.
+
+### Day 15
+[Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/)
+
+I knew almost straightaway what my approach to solving this problem was going to be.
+
+I struggled a bit with the actual code-writing portion because of some of Python's (and maybe LeetCode's) eccentricities – like with how the former passes lists by reference and not by value. My solution though – when I eventually got to it – was quite slow and memory inefficient. Looking forward to reading the solution article and analyzing some of the faster submissions.
