@@ -34,3 +34,8 @@ I knew almost straightaway what my approach to solving this problem was going to
 I struggled a bit with the actual code-writing portion because of some of Python's (and maybe LeetCode's) eccentricities – like with how the former passes lists by reference and not by value. My solution though – when I eventually got to it – was quite slow and memory inefficient. Looking forward to reading the solution article and analyzing some of the faster submissions.
 
 EDIT: Turns out my solution runs in O(N) time just like the others. Might be some inefficient method or comparison I'm doing. Although, the fastest solution presented is still objectively better than mine because it eliminates the need for backtracking. Good stuff.
+
+### Day 16
+Serialize and Deserialize Binary Tree (In Progress)
+
+Managed to write the serialization part of the problem without much hiccup yet (afaik). 🤔 Stopping in the middle of the deserialize portion for now and will continue tomorrow. This part is a bit more involved than the former I think.
