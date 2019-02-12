@@ -32,3 +32,5 @@ I didn't end up pursuing the dictionary route. Turns out it could still just be 
 I knew almost straightaway what my approach to solving this problem was going to be.
 
 I struggled a bit with the actual code-writing portion because of some of Python's (and maybe LeetCode's) eccentricities – like with how the former passes lists by reference and not by value. My solution though – when I eventually got to it – was quite slow and memory inefficient. Looking forward to reading the solution article and analyzing some of the faster submissions.
+
+EDIT: Turns out my solution runs in O(N) time just like the others. Might be some inefficient method or comparison I'm doing. Although, the fastest solution presented is still objectively better than mine because it eliminates the need for backtracking. Good stuff.
