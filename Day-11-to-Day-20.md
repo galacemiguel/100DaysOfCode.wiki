@@ -39,3 +39,10 @@ EDIT: Turns out my solution runs in O(N) time just like the others. Might be som
 Serialize and Deserialize Binary Tree (In Progress)
 
 Managed to write the serialization part of the problem without much hiccup yet (afaik). 🤔 Stopping in the middle of the deserialize portion for now and will continue tomorrow. This part is a bit more involved than the former I think.
+
+### Day 17
+[Serialize and Deserialize Binary Tree](https://leetcode.com/submissions/detail/207658057/)
+
+Problem was not really that difficult. All it mostly took was a queue on hand (and very many tries to overcome the edge cases 😅). Apart from that, not really much to write about. That was the last problem in the Binary Tree module though, so for the next few days, I will be working on a different set of problems.
+
+On to the next ones!
