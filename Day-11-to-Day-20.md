@@ -46,3 +46,10 @@ Managed to write the serialization part of the problem without much hiccup yet (
 Problem was not really that difficult. All it mostly took was a queue on hand (and very many tries to overcome the edge cases 😅). Apart from that, not really much to write about. That was the last problem in the Binary Tree module though, so for the next few days, I will be working on a different set of problems.
 
 On to the next ones!
+
+### Day 18
+[Binary Search](https://leetcode.com/problems/binary-search/)
+
+Took on the classic binary search problem. I've studied and answered this one before so it wasn't much trouble. Love to see this kind of problem though because I think it's one of the foundation algorithms in Computer Science. 
+
+The next few of the succeeding problems I will be answering will center around Binary Search because the module I just started is about the Binary Search algorithm and the many forms it can take. Excited! 🤩
