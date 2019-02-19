@@ -53,3 +53,8 @@ On to the next ones!
 Took on the classic binary search problem. I've studied and answered this one before so it wasn't much trouble. Love to see this kind of problem though because I think it's one of the foundation algorithms in Computer Science. 
 
 The next few of the succeeding problems I will be answering will center around Binary Search because the module I just started is about the Binary Search algorithm and the many forms it can take. Excited! 🤩
+
+### Day 19
+Sqrt(x) (In Progress)
+
+The algorithm to get this working is quite clear my mind. I just have yet to be able to translate it properly into code. A bit unwell right now so that is definitely shortening my patience. I know that if I stop blindly modifying my code, sit down, and really think about each step of what needs to happen in this algorithm, then I will get this to work.
