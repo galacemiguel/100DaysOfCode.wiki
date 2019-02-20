@@ -65,3 +65,5 @@ The algorithm to get this working is quite clear my mind. I just have yet to be 
 Finally managed to get down in code what was in my head since last night. Turns out helper functions can really help with that because they help break down your thoughts into isolated modular steps.
 
 Turns out my solution too closely followed the binary search template though since I was still needlessly producing an array. Faster solutions made use of plain old math. Don't yet understand those, but going to read up on the problem article to help shed some light on that approach.
+
+EDIT: Apparently I neglected a key constraint in the problem, which was that the answer only need be an integer. My solution calculated for too much only to throw it away in the end. Need to be mindful of that. Also, numbers are already inherently sorted, so the arrays really were unnecessary. Another thing to look out for in the next few problems.
