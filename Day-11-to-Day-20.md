@@ -58,3 +58,10 @@ The next few of the succeeding problems I will be answering will center around B
 Sqrt(x) (In Progress)
 
 The algorithm to get this working is quite clear my mind. I just have yet to be able to translate it properly into code. A bit unwell right now so that is definitely shortening my patience. I know that if I stop blindly modifying my code, sit down, and really think about each step of what needs to happen in this algorithm, then I will get this to work.
+
+### Day 20
+[Sqrt(x)](https://leetcode.com/problems/sqrtx/)
+
+Finally managed to get down in code what was in my head since last night. Turns out helper functions can really help with that because they help break down your thoughts into isolated modular steps.
+
+Turns out my solution too closely followed the binary search template though since I was still needlessly producing an array. Faster solutions made use of plain old math. Don't yet understand those, but going to read up on the problem article to help shed some light on that approach.
