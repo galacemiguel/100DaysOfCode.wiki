@@ -11,3 +11,10 @@ Search in Rotated Sorted Array (In Progress)
 Haven't tried writing a single line of code yet, but been thinking this one through.
 
 Thought of several different possible approaches. And played through them in my head – only to disappoint myself that they probably wouldn't work. I did just have a eureka moment earlier though which I think just might be the answer. Made sure to record it right away. Will try writing it out in code tomorrow.
+
+### Day 22
+[Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/)
+
+Bought myself a whiteboard to help me on this journey! I think it slowed me down at first though. 😅 That's fine though I think. Forces me to really think about my solution before putting it into code.
+
+Anyway, turns out my eureka moment from last time led me to the right answer. An array of sorted numbers (or in this case rotated sorted) will always have some interesting property you can exploit. Made sure to avoid having to generate an array as well now [as I learned from before](https://github.com/galacemiguel/100DaysOfCode/wiki/Day-11-to-Day-20#day-20). Had a good solution space- and time-complexity wise.
