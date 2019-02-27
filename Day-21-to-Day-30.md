@@ -18,3 +18,10 @@ Thought of several different possible approaches. And played through them in my 
 Bought myself a whiteboard to help me on this journey! I think it slowed me down at first though. 😅 That's fine though I think. Forces me to really think about my solution before putting it into code.
 
 Anyway, turns out my eureka moment from last time led me to the right answer. An array of sorted numbers (or in this case rotated sorted) will always have some interesting property you can exploit. Made sure to avoid having to generate an array as well now [as I learned from before](https://github.com/galacemiguel/100DaysOfCode/wiki/Day-11-to-Day-20#day-20). Had a good solution space- and time-complexity wise.
+
+### Day 24
+[First Bad Version](https://leetcode.com/problems/first-bad-version/)
+
+Another direct application of the Binary Search algorithm here – in this case of Template II.
+
+My answer was still stuck in the frame of mind of the first template though. Hope to address that for the next two problems under Template II. I also realized reading the solution that I can probably do better with these if I begun to verbalize my thoughts as if I were explaining to someone – a la "Rubber Duck Debugging".
