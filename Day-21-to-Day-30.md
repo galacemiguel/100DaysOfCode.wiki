@@ -25,3 +25,10 @@ Anyway, turns out my eureka moment from last time led me to the right answer. An
 Another direct application of the Binary Search algorithm here – in this case of Template II.
 
 My answer was still stuck in the frame of mind of the first template though. Hope to address that for the next two problems under Template II. I also realized reading the solution that I can probably do better with these if I begun to verbalize my thoughts as if I were explaining to someone – a la "Rubber Duck Debugging".
+
+### Day 25
+Find Peak Element
+
+Haven't started writing code yet. I tried voicing out what I was thinking as I was trying to solve the problem though and I found that it really helped! It helped me realize some things more clearly that probably wouldn't have been as obvious to me had I not been thinking out loud – which is probably the whole point of Rubber Duck Debugging. :sweat_smile:
+
+Will keep trying it for the following days. Should be good practice for an interview anyway! Regarding the problem though I think it's quite interesting. I feel like I'm on my way to a solution!
