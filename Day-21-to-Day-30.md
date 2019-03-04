@@ -27,7 +27,7 @@ Another direct application of the Binary Search algorithm here – in this case
 My answer was still stuck in the frame of mind of the first template though. Hope to address that for the next two problems under Template II. I also realized reading the solution that I can probably do better with these if I begun to verbalize my thoughts as if I were explaining to someone – a la "Rubber Duck Debugging".
 
 ### Day 25
-Find Peak Element
+Find Peak Element (In Progress)
 
 Haven't started writing code yet. I tried voicing out what I was thinking as I was trying to solve the problem though and I found that it really helped! It helped me realize some things more clearly that probably wouldn't have been as obvious to me had I not been thinking out loud – which is probably the whole point of Rubber Duck Debugging. :sweat_smile:
 
