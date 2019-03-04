@@ -32,3 +32,10 @@ Find Peak Element (In Progress)
 Haven't started writing code yet. I tried voicing out what I was thinking as I was trying to solve the problem though and I found that it really helped! It helped me realize some things more clearly that probably wouldn't have been as obvious to me had I not been thinking out loud – which is probably the whole point of Rubber Duck Debugging. :sweat_smile:
 
 Will keep trying it for the following days. Should be good practice for an interview anyway! Regarding the problem though I think it's quite interesting. I feel like I'm on my way to a solution!
+
+### Day 26
+[Find Peak Element](https://leetcode.com/problems/find-peak-element/)
+
+Tried solving in the morning as soon as I got to work instead of when I get back home. Helped on one hand because my problem solving mind is more active during the day, but hindered on the other because I couldn't talk myself through my solution. Maybe solving at home in the morning before going to work would be the best of both worlds. 🤔
+
+Regarding the problem though, I tried solving it with what I think followed a Template II algorithm, but I was running into infinite loops until I brought it back down to effectively (what I understand to be) a Template I. Might still not quite get the difference. Will try to study it later. Am quite proud of how I was able to break the problem down for this one though – which is definitely due to the rubber duck debugging I did the day prior.
