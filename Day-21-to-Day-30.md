@@ -39,3 +39,10 @@ Will keep trying it for the following days. Should be good practice for an inter
 Tried solving in the morning as soon as I got to work instead of when I get back home. Helped on one hand because my problem solving mind is more active during the day, but hindered on the other because I couldn't talk myself through my solution. Maybe solving at home in the morning before going to work would be the best of both worlds. 🤔
 
 Regarding the problem though, I tried solving it with what I think followed a Template II algorithm, but I was running into infinite loops until I brought it back down to effectively (what I understand to be) a Template I. Might still not quite get the difference. Will try to study it later. Am quite proud of how I was able to break the problem down for this one though – which is definitely due to the rubber duck debugging I did the day prior.
+
+### Day 27
+[Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
+
+It's becoming clearer to me that these problems are all really just some form of Binary Search with varying conditions.
+
+This one took a little longer and was more difficult for me given [my abnormal schedule today](https://twitter.com/galacemiguel/status/1102785986839212033). Trying to solve it at first was really hard because I jumped straight into code without really thinking it through – which I've learned is usually a recipe for disaster. When I had time to think about it as I walked home from work though, I slowly dawned on a solution.
