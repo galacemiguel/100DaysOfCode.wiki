@@ -46,3 +46,10 @@ Regarding the problem though, I tried solving it with what I think followed a Te
 It's becoming clearer to me that these problems are all really just some form of Binary Search with varying conditions.
 
 This one took a little longer and was more difficult for me given [my abnormal schedule today](https://twitter.com/galacemiguel/status/1102785986839212033). Trying to solve it at first was really hard because I jumped straight into code without really thinking it through – which I've learned is usually a recipe for disaster. When I had time to think about it as I walked home from work though, I slowly dawned on a solution.
+
+### Day 28
+Search for a Range (In Progress)
+
+This one is looking a bit difficult for me right now. I brainstormed a solution that might work away from the keyboard.
+
+Still trying to translate it into code though. Running into some bugs with the implementation. Hopefully this is a solution that will work though and I'll be able to work out the kinks tomorrow.
