@@ -53,3 +53,10 @@ Search for a Range (In Progress)
 This one is looking a bit difficult for me right now. I brainstormed a solution that might work away from the keyboard.
 
 Still trying to translate it into code though. Running into some bugs with the implementation. Hopefully this is a solution that will work though and I'll be able to work out the kinks tomorrow.
+
+### Day 29
+[Search for a Range](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/)
+
+Turns out I couldn't translate the initial solution I had in my head into code properly. Ran in to too many edge cases. Was close to banging my head against a wall because I kept persisting with my original idea.
+
+Props to my girlfriend though for giving me the obvious solution I should have gone for in the first place. I guess I was just too invested in _my way_ that I didn't see there was _a better (and simpler) way_. Even when I took a break I attached myself too much to the same path and never rethought the problem. Goes to show you can't just force one way with these. You really need to be able to explore multiple divergent paths and not be afraid to abandon those you've already gone deep in. Lesson learned.
