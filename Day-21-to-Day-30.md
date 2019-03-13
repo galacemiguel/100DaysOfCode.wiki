@@ -60,3 +60,12 @@ Still trying to translate it into code though. Running into some bugs with the i
 Turns out I couldn't translate the initial solution I had in my head into code properly. Ran in to too many edge cases. Was close to banging my head against a wall because I kept persisting with my original idea.
 
 Props to my girlfriend though for giving me the obvious solution I should have gone for in the first place. I guess I was just too invested in _my way_ that I didn't see there was _a better (and simpler) way_. Even when I took a break I attached myself too much to the same path and never rethought the problem. Goes to show you can't just force one way with these. You really need to be able to explore multiple divergent paths and not be afraid to abandon those you've already gone deep in. Lesson learned.
+
+### Day 30
+Find K Closest Elements (In Progress)
+
+Didn't finish, but proud nonetheless since I managed to bring myself to start in spite of wanting so badly to sleep instead.
+
+I was initially going to content myself with just whiteboarding a solution, but I fooled myself into typing out some code with the "work for just for 5 minutes" trick. Of course, I didn't end up working for just 5 minutes and I got far enough such that (I think) I only need handle one more edge case to arrive at the answer.
+
+I was reckless with my submits though, due most likely to my grogginess. Will try not to be so impatient next time.
