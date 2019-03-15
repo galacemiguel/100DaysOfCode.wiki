@@ -6,3 +6,10 @@ A bit deflated after that solve if I'm being honest. Took too many submits and, 
 I appropriated an empty conference room at my office earlier to try to figure this out and I came up with an O(n) solution. (It was good practice for a whiteboard interview, though I wasn't really thinking out loud.) I thought that it was going to be enough – and technically it was – to finish in time, but it turns out there exists an O(log n) solution so I will spend the day tomorrow revisiting the problem to try to figure it out!
 
 A fresh start will help clear my mind!
+
+### Day 32
+[Find K Closest Elements](https://leetcode.com/problems/find-k-closest-elements/) (Study)
+
+This is the first day I'm not attempting to work on a new problem or one I haven't yet solved.
+
+And I absolutely think it was every bit as productive if not more so than any of the other days I have been solving problems. I really learned a lot carefully studying the sample solutions – about time complexity, different techniques, and different ways of thinking. I also found that the solution I came up with was what most others worked out too (which was comforting). And that the optimal solution was really an outlier, but one I am definitely still aiming for.
