@@ -13,3 +13,10 @@ A fresh start will help clear my mind!
 This is the first day I'm not attempting to work on a new problem or one I haven't yet solved.
 
 And I absolutely think it was every bit as productive if not more so than any of the other days I have been solving problems. I really learned a lot carefully studying the sample solutions – about time complexity, different techniques, and different ways of thinking. I also found that the solution I came up with was what most others worked out too (which was comforting). And that the optimal solution was really an outlier, but one I will continue to aim for.
+
+### Day 33
+Pow(x, n)
+
+This is one of those problems right now I have almost zero clue on how to solve.
+
+Not much to write about other than that I guess. It seems to need some kind of Math trickery I just might not know, so I'm not sure how much use there is for me to sit on the problem. Will give it another day I guess, then well, we'll see.  🤷‍♂️ 
