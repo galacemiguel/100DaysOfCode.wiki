@@ -19,4 +19,11 @@ Pow(x, n) (In Progress)
 
 This is one of those problems right now I have almost zero clue on how to solve.
 
-Not much to write about other than that I guess. It seems to need some kind of Math trickery I just might not know, so I'm not sure how much use there is for me to sit on the problem. Will give it another day I guess, then well, we'll see.  🤷‍♂️ 
+Not much to write about other than that I guess. It seems to need some kind of Math trickery I just might not know, so I'm not sure how much use there is for me to sit on the problem. Will give it another day I guess, then well, we'll see.  🤷‍♂️
+
+### Day 34
+Pow(x, n) (In Progress)
+
+Opened up a Wiki page to help me make sense of the problem (or more the math, really).
+
+I found the solution and it's something called [Exponentiation by squaring](https://en.wikipedia.org/wiki/Exponentiation_by_squaring#Basic_method). There's pseudocode for the algorithm, but I'm trying not to just copy it. Want to at least be able to write it from my understanding of the math – and right now I'm proving unsuccessful. 😅 Bit sleepy and (too) frustrated at this point. Will leave it for tomorrow!
