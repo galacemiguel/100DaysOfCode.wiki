@@ -27,3 +27,12 @@ Pow(x, n) (In Progress)
 Opened up a Wiki page to help me make sense of the problem (or more the math, really).
 
 I found the solution and it's something called [Exponentiation by squaring](https://en.wikipedia.org/wiki/Exponentiation_by_squaring#Basic_method). There's pseudocode for the algorithm, but I'm trying not to just copy it. Want to at least be able to write it from my understanding of the math – and right now I'm proving unsuccessful. 😅 Bit sleepy and (too) frustrated at this point. Will leave it for tomorrow!
+
+### Day 35
+[Pow(x, n)](https://leetcode.com/problems/powx-n/)
+
+Returned to the problem first thing at work and finally settled on the recursive solution.
+
+Based on the [Exponentiation by squaring Wiki page](https://en.wikipedia.org/wiki/Exponentiation_by_squaring#Basic_method) I was reading last night, I had kept trying to implement an iterative version. I think though that the approach denoted by the formula might not have had an iterative implementation – and reading through a few of the iterative approaches, it seems those did have a different approach entirely. I guess I kept trying to force myself through a wall last night where there was no opening. 😅
+
+I managed to write the recursive solution with relative ease though. It translates much nicer from the formula I had been looking at. Though I wish I hadn't basically shown myself the solution beforehand. I wonder if I still would have gotten it as easily. My consolation though is I at least understand the math.
