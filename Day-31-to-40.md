@@ -36,3 +36,10 @@ Returned to the problem first thing at work and finally settled on the recursive
 Based on the [Exponentiation by squaring Wiki page](https://en.wikipedia.org/wiki/Exponentiation_by_squaring#Basic_method) I was reading last night, I had kept trying to implement an iterative version. I think though that the approach denoted by the formula might not have had an iterative implementation – and reading through a few of the iterative approaches, it seems those did have a different approach entirely. I guess I kept trying to force myself through a wall last night where there was no opening. 😅
 
 I managed to write the recursive solution with relative ease though. It translates much nicer from the formula I had been looking at. Though I wish I hadn't basically shown myself the solution beforehand. I wonder if I still would have gotten it as easily. My consolation though is I at least understand the math.
+
+### Day 36
+[Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/)
+
+Maybe one of my easiest solves so far on my #100DaysOfCode journey. I think the LeetCode gods threw me a bone after they knew I had so much trouble with the last one. 😅
+
+This one was Binary Search in its purest form – and very similar to [the Sqrt(x) problem I tackled from Days 19–20](https://github.com/galacemiguel/100DaysOfCode/wiki/Day-11-to-Day-20#day-20). Good to have seen I learned from that previous experience. Previously, I needlessly built a list and operated over that to perform the Binary Search. But now, I consciously stopped myself from taking a similar approach because I knew that it would be slower (not from a Big O standpoint, but just by raw speed).
