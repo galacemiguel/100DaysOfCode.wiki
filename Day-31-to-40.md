@@ -43,3 +43,10 @@ I managed to write the recursive solution with relative ease though. It translat
 Maybe one of my easiest solves so far on my #100DaysOfCode journey. I think the LeetCode gods threw me a bone after they knew I had so much trouble with the last one. 😅
 
 This one was Binary Search in its purest form – and very similar to [the Sqrt(x) problem I tackled from Days 19–20](https://github.com/galacemiguel/100DaysOfCode/wiki/Day-11-to-Day-20#day-20). Good to have seen I learned from that previous experience. Previously, I needlessly built a list and operated over that to perform the Binary Search. But now, I consciously stopped myself from taking a similar approach because I knew that it would be slower (not from a Big O standpoint, but just by raw speed).
+
+### Day 36
+[Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/)
+
+Another not-so-difficult one!
+
+Again, almost a direct application of one of the 3 templates of Binary Search – in this case [Template III](https://leetcode.com/explore/learn/card/binary-search/135/template-iii/936/). I'm thankful for these review problems though because I realized I didn't really understand the templates until just 3 or 4 problems ago. Going over these helped me reinforce what learnings I should have had when the templates were introduced to me in the first place. 😅 But I understand now the differences between the three in their terminating condition, search narrowing logic, and need for post-processing (or lack thereof)! 🎉
