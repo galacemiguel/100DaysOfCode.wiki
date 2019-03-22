@@ -44,7 +44,7 @@ Maybe one of my easiest solves so far on my #100DaysOfCode journey. I think the 
 
 This one was Binary Search in its purest form – and very similar to [the Sqrt(x) problem I tackled from Days 19–20](https://github.com/galacemiguel/100DaysOfCode/wiki/Day-11-to-Day-20#day-20). Good to have seen I learned from that previous experience. Previously, I needlessly built a list and operated over that to perform the Binary Search. But now, I consciously stopped myself from taking a similar approach because I knew that it would be slower (not from a Big O standpoint, but just by raw speed).
 
-### Day 36
+### Day 37
 [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/)
 
 Another not-so-difficult one!
