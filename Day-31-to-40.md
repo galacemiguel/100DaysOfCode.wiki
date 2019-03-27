@@ -50,3 +50,10 @@ This one was Binary Search in its purest form – and very similar to [the Sqrt(
 Another not-so-difficult one!
 
 Again, almost a direct application of one of the 3 templates of Binary Search – in this case [Template III](https://leetcode.com/explore/learn/card/binary-search/135/template-iii/936/). I'm thankful for these review problems though because I realized I didn't really understand the templates until just 3 or 4 problems ago. Going over these helped me reinforce what learnings I should have had when the templates were introduced to me in the first place. 😅 But I understand now the differences between the three in their terminating condition, search narrowing logic, and need for post-processing (or lack thereof)! 🎉
+
+### Day 38
+Find Minimum in Rotated Sorted Array II (In Progress)
+
+This one is a variant of [the Day 27 Problem](https://github.com/galacemiguel/100DaysOfCode/wiki/Day-21-to-Day-30#day-27).
+
+I have a solution right now passing 185/192 test cases. Not quite there yet, but proud that it is much shorter than my solution to the problem from before. Definitely comes from now understanding the Binary Search templates! 😅 There is an edge case I'm missing though, which I think will push the runtime beyond just O(log n), and up to maybe O(n). 🤔
