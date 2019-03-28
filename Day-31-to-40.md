@@ -57,3 +57,10 @@ Find Minimum in Rotated Sorted Array II (In Progress)
 This one is a variant of [the Day 27 Problem](https://github.com/galacemiguel/100DaysOfCode/wiki/Day-21-to-Day-30#day-27).
 
 I have a solution right now passing 185/192 test cases. Not quite there yet, but proud that it is much shorter than my solution to the problem from before. Definitely comes from now understanding the Binary Search templates! 😅 There is an edge case I'm missing though, which I think will push the runtime beyond just O(log n), and up to maybe O(n). 🤔
+
+### Day 39
+[Find Minimum in Rotated Sorted Array II](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/)
+
+Not quite sure why, but this was one hell of a satisfying solve. Maybe cause I had put it off for about 3 days, so it felt as if a weight had been lifted off my shoulders. 
+
+Anyhow, it looks like my hunch was right. Average case is O(log n) – worst case O(n). My previous submission was not too far off. Just needed to handle the worst case scenario. Want to add that I came up with a nice way to visualize this problem and it definitely helped me formulate my solution. Maybe given as how I am quite a visual learner, I ought to try to make a diagram of the problems as I attempt to solve them.
