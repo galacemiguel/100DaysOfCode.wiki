@@ -64,3 +64,14 @@ I have a solution right now passing 185/192 test cases. Not quite there yet, but
 Not quite sure why, but this was one hell of a satisfying solve. Maybe cause I had put it off for about 3 days, so it felt as if a weight had been lifted off my shoulders. 
 
 Anyhow, it looks like my hunch was right. Average case is O(log n) – worst case O(n). My previous submission was not too far off. Just needed to handle the worst case scenario. Want to add that I came up with a nice way to visualize this problem and it definitely helped me formulate my solution. Maybe given as how I am quite a visual learner, I ought to try to make a diagram of the problems as I attempt to solve them.
+
+### Day 40
+Intersection of Two Arrays (In Progress)
+
+Have spent more time so far thinking about this one than writing code to solve it.
+
+Thought I had an answer already, but came out with a solution for computing the union of two arrays rather than their intersection. :joy: Might have been the long week. Anyway, I do think I know how to do it in O(n log n) time on average:
+1. Sort each list
+2. Iterate over the shorter list and for each number, binary search for the same number in the second list
+3. If found, append it to another array for storing the intersections, otherwise, just continue iterating
+4. When you reach the end of the shorter list, your array should have the intersection of the two arrays
