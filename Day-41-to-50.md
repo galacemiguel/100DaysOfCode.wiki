@@ -18,3 +18,12 @@ More or less the same technique, but with the direct use of a hash and not sets.
 I couldn't stop myself from grinning when I saw that this would be my problem for the day. 😁
 
 Have actually already been asked to whiteboard this at an interview. And the long and short of it is I made it out alive and it was the best internship experience ever! :joy: But regarding the problem itself, the naive way to do it – and my first instinct during the interview – would be an _O(n²)_ solution. There is, however, a way to do it in _O(n)_ time with two pointers and the right conditionals. This is what I implemented here!
+
+### Day 44
+[Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/)
+
+Déjà vu. 😅 Again came up with a _O(n log n)_ solution using Binary Search when I could have done it in _O(n)_ with **a Set**.
+
+The Set solution was definitely more obvious, but I think I was trying to be too clever. I forgot that sorting an array – which was required by the first part of my solution – would cost _O(n log n)_ and not just _O(log n)_. Same problem as with before again though: that the Set way would be more expensive space-wise whereas the Binary Search solution could be achieved in constant _(O(1))_ space if the sorting of the array were done in place. Again, a classic case of [Space–time tradeoff](https://en.wikipedia.org/wiki/Space%E2%80%93time_tradeoff).
+
+A solution having to do with Cycle Detection was also brought up boasting the best of both worlds, space- and time-wise, but I'm too sleepy right now to process it. 😴 Might take a look again tomorrow or this weekend.
