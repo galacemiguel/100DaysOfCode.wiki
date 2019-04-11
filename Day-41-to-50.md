@@ -27,3 +27,10 @@ Déjà vu. 😅 Again came up with a _O(n log n)_ solution using Binary Search w
 The Set solution was definitely more obvious, but I think I was trying to be too clever. I forgot that sorting an array – which was required by the first part of my solution – would cost _O(n log n)_ and not just _O(log n)_. Same problem as with before again though: that the Set way would be more expensive space-wise whereas the Binary Search solution could be achieved in constant _(O(1))_ space if the sorting of the array were done in place. Again, a classic case of [Space–time tradeoff](https://en.wikipedia.org/wiki/Space%E2%80%93time_tradeoff).
 
 A solution having to do with Cycle Detection was also brought up boasting the best of both worlds, space- and time-wise, but I'm too sleepy right now to process it. 😴 Might take a look again tomorrow or this weekend.
+
+### Day 45
+[Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/)
+
+Quite an easy problem to solve conceptually. I knew almost instantly what my approach would be after reading it.
+
+There were very many edge cases though given the implementation I was going for. I didn't want to resort to operating directly on the given lists, so I worked with index pointers instead. That solution forced me toward more if-else blocks than I would like. Nonetheless, I completed a solution that would run in _O(n + m)_ time as had been asked.
