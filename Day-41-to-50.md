@@ -34,3 +34,10 @@ A solution having to do with Cycle Detection was also brought up boasting the be
 Quite an easy problem to solve conceptually. I knew almost instantly what my approach would be after reading it.
 
 There were very many edge cases though given the implementation I was going for. I didn't want to resort to operating directly on the given lists, so I worked with index pointers instead. That solution forced me toward more if-else blocks than I would like. Nonetheless, I completed a solution that would run in _O(n + m)_ time as had been asked.
+
+### Day 46
+Find K-th Smallest Pair Distance (In Progress)
+
+This one is quite an interesting problem. Has really had me thinking and will definitely keep me thinking over the weekend.
+
+I thought to try a naive solution first since I wasn't really sure if there exists a faster way. That attempt timed out though, so that means there is still room to optimize. Right now, my run time is _O(n² + n log n)_. The first term is me generating all the pairs and the next is having to sort the distances. I **think** generating all the pairs is a requirement, so I might have to look at optimizing out the second term.
