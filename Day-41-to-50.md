@@ -41,3 +41,14 @@ Find K-th Smallest Pair Distance (In Progress)
 This one is quite an interesting problem. Has really had me thinking and will definitely keep me thinking over the weekend.
 
 I thought to try a naive solution first since I wasn't really sure if there exists a faster way. That attempt timed out though, so that means there is still room to optimize. Right now, my run time is _O(n² + n log n)_. The first term is me generating all the pairs and the next is having to sort the distances. I **think** generating all the pairs is a requirement, so I might have to look at optimizing out the second term.
+
+**Correction:** The run time for my initial solution was _O(n² log n)_.
+
+### Day 47
+Find K-th Smallest Pair Distance (In Progress)
+
+Still have yet to solve this one, but glad to have encountered this problem!
+
+Learning a lot from this experience thanks to my friend, [@Hikari9](https://github.com/Hikari9), namely that it's okay to read solutions if I'm stuck (which I did) and that Python code generally runs quite slowly (which surprised me). The latter also forced me to rewrite my solution in Java, which I legitimately have not touched in years (and it was syntax error hell). But when my code finally did compile and run, I ran across a **Memory Limit Exceeded** error. 😅
+
+Am currently implementing a not-in-place quickselect solution, so will probably try for an in-place version tomorrow.
