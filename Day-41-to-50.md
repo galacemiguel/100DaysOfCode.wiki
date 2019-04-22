@@ -52,3 +52,10 @@ Still have yet to solve this one, but glad to have encountered this problem!
 Learning a lot from this experience thanks to my friend, [@Hikari9](https://github.com/Hikari9), namely that it's okay to read solutions if I'm stuck (which I did) and that Python code generally runs quite slowly (which surprised me). The latter also forced me to rewrite my solution in Java, which I legitimately have not touched in years (and it was syntax error hell). But when my code finally did compile and run, I ran across a **Memory Limit Exceeded** error. 😅
 
 Am currently implementing a not-in-place quickselect solution, so will probably try for an in-place version tomorrow.
+
+### Day 48
+[Find K-th Smallest Pair Distance](https://leetcode.com/problems/find-k-th-smallest-pair-distance/)
+
+Definitely one of the hardest problems I've come across on this journey so far!
+
+Unfortunately, even an in-place quickselect solution, like I was trying to do initially, would have run into Memory Limit Exceeded errors, so I instead tried implementing one of the Binary Search solutions brought up in the problem discussion board. That solution forced me to reframe my thinking in terms of Binary Search again. I nearly forgot the three templates, but I was able to see this one was of the Template II variety! It all became clearer for me after that. Hoping I'll better be able to recognize these types of problems in the future!
