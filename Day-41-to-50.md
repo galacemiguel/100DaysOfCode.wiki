@@ -59,3 +59,16 @@ Am currently implementing a not-in-place quickselect solution, so will probably 
 Definitely one of the hardest problems I've come across on this journey so far!
 
 Unfortunately, even an in-place quickselect solution, like I was trying to do initially, would have run into Memory Limit Exceeded errors, so I instead tried implementing one of the Binary Search solutions brought up in the problem discussion board. That solution forced me to reframe my thinking in terms of Binary Search again. I nearly forgot the three templates, but I was able to see this one was of the Template II variety! It all became clearer for me after that. Hoping I'll better be able to recognize these types of problems in the future!
+
+### Day 49
+Split Array Largest Sum (In Progress)
+
+Haven't yet been able to give too much time to this, but I think I've come up with a possible Binary Search solution.
+
+It will (might?) work this way:
+1. First, evenly divide the array into _m_ contiguous subarrays.
+2. Get the sum of each of the subarrays and find the average among all sums.
+3. For each index that split the array into subarrays, move it left or right by Binary Search until it comes as close as possible to the average we got earlier.
+4. When you reach the end, determine which subarray has the least sum and return that.
+
+**No clue** if this will work, but it's the best possible solution I have in my head right now. Will try to implement it tomorrow.
