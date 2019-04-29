@@ -72,3 +72,10 @@ It will (might?) work this way:
 4. When you reach the end, determine which subarray has the least sum and return that.
 
 **No clue** if this will work, but it's the best possible solution I have in my head right now. Will try to implement it tomorrow.
+
+### Day 50
+[Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/)
+
+Again, another quite difficult problem. Had to refer again to the solution to get this one.
+
+Still not 100% on how it works. I understand what's going on with the algorithm at a high level, but I need and want to dig into its details to see exactly why it is able to find the answer we're looking for. One interesting thing I did learn from this problem and looking through a few solutions is how most problems can be broken down into distinct subproblems that, when solved together, sum up to a solution to the bigger problem. Interesting stuff.
