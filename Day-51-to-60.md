@@ -25,3 +25,13 @@ Turns out I was missing some edge cases in the solution I had thought up. I forg
 ```
 
 I **think** I have all my bases covered now though. Still haven't passed all test cases yet unfortunately. Getting a time limit exceeded error. Python is really quite slow unfortunately. And it doesn't help that LeetCode doesn't adjust the time limits per language. I might try implementing the same solution tomorrow in Java get a faster time. Not really sure if there's an algorithm that would be an order of magnitude less than BFS to help otherwise.
+
+### Day 54
+
+Apparently just rewriting my solution in Java wasn't enough for that one test case! I also had to do away with having to serialize and decode ordered pairs for storage and retrieval from the set and queue required by my solution. That was what caused the bottleneck it turns out.
+
+I was able to eliminate the need for serializing and decoding in the set by eliminating the set entirely. I initially needed the set to keep track of cells I had already visited, but the same could have been accomplished by just changing the value of cells before they were about to be enqueued from '1' to something like '*'. That would ensure they couldn't be enqueued again.
+
+As for doing away with the serializing and decoding in the queue, I just needed to create a class for holding the respective `x, y` values of the pair. That `Pair` class could then be placed directly in the queue and its values could be retrieved just as easily.
+
+Problem solved! 💪
