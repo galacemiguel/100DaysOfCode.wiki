@@ -35,3 +35,9 @@ I was able to eliminate the need for serializing and decoding in the set by elim
 As for doing away with the serializing and decoding in the queue, I just needed to create a class for holding the respective `x, y` values of the pair. That `Pair` class could then be placed directly in the queue and its values could be retrieved just as easily.
 
 Problem solved! 💪
+
+### Day 55
+
+Have begun [a new problem](https://leetcode.com/problems/open-the-lock/) and it seems to be another direct application of BFS. I think it's quite interesting how (effectively) the same problem can be reframed in different ways yet be grounded in the same solution. It's encouraging that the skills can be translated across problems quite easily.
+
+I have begun writing my solution as well! Still not working yet though. I have a logic error somewhere. Feel like I'm quite close already though. Will crush those bugs tomorrow! 🐛
