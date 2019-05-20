@@ -41,3 +41,9 @@ Problem solved! 💪
 Have begun [a new problem](https://leetcode.com/problems/open-the-lock/) and it seems to be another direct application of BFS. I think it's quite interesting how (effectively) the same problem can be reframed in different ways yet be grounded in the same solution. It's encouraging that the skills can be translated across problems quite easily.
 
 I have begun writing my solution as well! Still not working yet though. I have a logic error somewhere. Feel like I'm quite close already though. Will crush those bugs tomorrow! 🐛
+
+### Day 56
+
+Still on the same problem, but calling it a day because I'm not getting into any kind of flow. Just kind of banging my head against the wall.
+
+I need to take a step back and work on this when I'm not pressuring myself to complete it right away! Having a hard time because I know I need to finish a task at work. Will try again tomorrow when that's out of the way! Though I now know at least why exactly my solution isn't yet working. Just having a hard time figuring out when to increment my `turns` count. I think aside from that the algorithm is correct, so it should be solved after. :thinking:
