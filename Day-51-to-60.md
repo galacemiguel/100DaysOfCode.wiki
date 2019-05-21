@@ -47,3 +47,9 @@ I have begun writing my solution as well! Still not working yet though. I have a
 Still on the same problem, but calling it a day because I'm not getting into any kind of flow. Just kind of banging my head against the wall.
 
 I need to take a step back and work on this when I'm not pressuring myself to complete it right away! Having a hard time because I know I need to finish a task at work. Will try again tomorrow when that's out of the way! Though I now know at least why exactly my solution isn't yet working. Just having a hard time figuring out when to increment my `turns` count. I think aside from that the algorithm is correct, so it should be solved after. :thinking:
+
+### Day 57
+
+Conceptually, I've figured out how to properly count `turns` – to store it in the queue along with its corresponding combination. I applied the solution to my Python code, but it is currently timing out – even for quite simple input. Again, not sure if this is cause Python is slow or my code could still be optimized (the latter I am sure of though). But right now I am assuming the former and so am first rewriting my solution in Java.
+
+I've already done this multiple times for this problem set, so I'm wondering if I should always write in Java from the beginning. :thinking: It is quite frustrating though how verbose Java is compared to something like Python. Just wish there was a best of both worlds in terms of speed and conciseness.
