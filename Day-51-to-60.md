@@ -53,3 +53,11 @@ I need to take a step back and work on this when I'm not pressuring myself to co
 Conceptually, I've figured out how to properly count `turns` – to store it in the queue along with its corresponding combination. I applied the solution to my Python code, but it is currently timing out – even for quite simple input. Again, not sure if this is cause Python is slow or my code could still be optimized (the latter I am sure of though). But right now I am assuming the former and so am first rewriting my solution in Java.
 
 I've already done this multiple times for this problem set, so I'm wondering if I should always write in Java from the beginning. :thinking: It is quite frustrating though how verbose Java is compared to something like Python. Just wish there was a best of both worlds in terms of speed and conciseness.
+
+### Day 58
+
+Finally got to solve [Open the Lock](https://leetcode.com/problems/open-the-lock/)!
+
+Turns out it wasn't a programming language thing. I just forgot to mark off all combinations I had already visited! 😅 It was that and one edge case for determining the impossibility of some input. I know that this solution can still be optimized somehow though because we are only blindly going through combinations (effectively by brute force). We could do better by following a heuristic that would tell us how close we are to our goal.
+
+In non-technical terms – and if I remember my CS classes correctly – that would mean a function that could identify the "closeness" of one state to the solution versus that of another. It would guide us in choosing paths that would be closer to the target and that could potentially lead us to the answer faster than if we were to do it blindly (as is the case now).
