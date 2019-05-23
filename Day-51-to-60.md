@@ -61,3 +61,9 @@ Finally got to solve [Open the Lock](https://leetcode.com/problems/open-the-lock
 Turns out it wasn't a programming language thing. I just forgot to mark off all combinations I had already visited! 😅 It was that and one edge case for determining the impossibility of some input. I know that this solution can still be optimized somehow though because we are only blindly going through combinations (effectively by brute force). We could do better by following a heuristic that would tell us how close we are to our goal.
 
 In non-technical terms – and if I remember my CS classes correctly – that would mean a function that could identify the "closeness" of one state to the solution versus that of another. It would guide us in choosing paths that would be closer to the target and that could potentially lead us to the answer faster than if we were to do it blindly (as is the case now).
+
+### Day 59
+
+Taking on [this problem](https://leetcode.com/problems/perfect-squares/) now!
+
+Still just figuring out how to approach it. At this point I'm still not really sure. 😅 Have cooked up two ideas, but I don't think either will work. I guess I need to approach it more from a BFS point of view.
