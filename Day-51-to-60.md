@@ -67,3 +67,9 @@ In non-technical terms – and if I remember my CS classes correctly – that wo
 Taking on [this problem](https://leetcode.com/problems/perfect-squares/) now!
 
 Still just figuring out how to approach it. At this point I'm still not really sure. 😅 Have cooked up two ideas, but I don't think either will work. I guess I need to approach it more from a BFS point of view.
+
+### Day 60
+
+Solved it! Again was just another direct application of BFS as is suggested by the problem set.
+
+Reframing it in my head to be just like the last problem really helped, but thinking of it in that way is not really the intuitive way of looking at it, so it took me a bit more time to solve. Interestingly though – and not surprisingly – there are other ways to solve it: one through dynamic programming, and another mathematically. The dynamic programming solution is quite interesting and I would like to try implementing it (maybe this weekend) as I don't really have much experience with DP.
