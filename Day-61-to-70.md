@@ -34,3 +34,19 @@ Still figuring out how to optimize. 🤔 Again, also considering re-implementing
 I was stuck for quite a while, so I went ahead and took a look at some other submissions. I was missing an alternative approach that never occurred to me! I could stack just the indexes of the temperatures and derive all the data I needed from that index at every iteration. This saved me from having to store more information than was necessary in the stack, which was good space- and time-wise it turned out as well!
 
 Might have missed this one since I've become a bit rusty at this point. Thinking about reframing the whole thing and looking at it, from this point forward, as just being **35 Days of Code** (since that's all I have left). The whole 100 days thing is feeling like too much of a grind at this stage.
+
+### Day 66
+
+Writing this late, but this day marked my "1st day" of the 35 remaining days! Tackled another familiar problem—one that I had actually already dealt with in a class before.
+
+The problem was to evaluate an expression written in [Reverse Polish Notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation). Here is an example:
+```
+9 27 + 5 -
+```
+
+This translates to:
+```
+(9 + 27) - 5
+```
+
+Evaluating it is really just a straightforward implementation of the stack and I was able to get to an answer fairly quickly! Just needed to watch for some edge cases here and there.
