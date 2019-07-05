@@ -50,3 +50,9 @@ This translates to:
 ```
 
 Evaluating it is really just a straightforward implementation of the stack and I was able to get to an answer fairly quickly! Just needed to watch for some edge cases here and there.
+
+### Day 67
+
+New day, new problem! Haven't given myself time to actually write anything yet, but I have given the problem some thought.
+
+Should take not much more than another fairly straightforward implementation of the stack. The problem is just to (deep) clone a connected undirected graph given one of its nodes. I think the solution would just be to traverse each node all while enqueueing its neighbors and maintaining an array of already-visited nodes. Will work on implementing that next! 💪
