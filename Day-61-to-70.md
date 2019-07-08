@@ -56,3 +56,9 @@ Evaluating it is really just a straightforward implementation of the stack and I
 New day, new problem! Haven't given myself time to actually write anything yet, but I have given the problem some thought.
 
 Should take not much more than another fairly straightforward implementation of the stack. The problem is just to (deep) clone a connected undirected graph given one of its nodes. I think the solution would just be to traverse each node all while enqueueing its neighbors and maintaining an array of already-visited nodes. Will work on implementing that next! 💪
+
+### Day 68
+
+Turns out to not have been as straightforward as I thought. 🤔 Haven't gotten my solution to work yet though I think it should just be doable with cloning done on top of the traversal method I discussed earlier. Running into some issues with my implementation though. Not yet quite sure where.
+
+Also right now I'm having to maintain two stacks—one for the clones and one for the given nodes. Looking deeper into it now though, I think I should be able to remove the latter in favor of just the former.
