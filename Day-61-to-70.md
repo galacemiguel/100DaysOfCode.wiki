@@ -62,3 +62,25 @@ Should take not much more than another fairly straightforward implementation of 
 Turns out to not have been as straightforward as I thought. 🤔 Haven't gotten my solution to work yet though I think it should just be doable with cloning done on top of the traversal method I discussed earlier. Running into some issues with my implementation though. Not yet quite sure where.
 
 Also right now I'm having to maintain two stacks—one for the clones and one for the given nodes. Looking deeper into it now though, I think I should be able to remove the latter in favor of just the former.
+
+### Day 69
+
+(It's been almost a month.) Down, but not out!
+
+--
+
+I learned something from a hiking trip recently. I am a fairly active person and can get up and down with most people, but coming down the mountain we had just climbed, I was deeply uncomfortable. And for various reasons: the fatigue, my throbbing head, the mud, the ick.
+
+So I sped through, left the group, and charged ahead. I thought I was brave for doing so. Until all alone, I could hear my thoughts out loud. Why was I rushing so hard? And then, I realized that it was not because I was brave, but because I was scared—and uncomfortable.
+
+And then it dawned on me that with most things that challenged me, I had done the same thing, thinking I was brave. But really I was not so. So, at that point on my way back, I slowed down. And surrendered to my discomfort.
+
+--
+
+Pardon the anecdote, but I think it is timely and applicable to this challenge I have imposed upon myself. I've been trying to run through with my head down to get to the finish line.
+
+But have been neglecting to surrender to the discomfort, and then, the growth I am after.
+
+P.S.
+
+I finished the Clone Graph problem and will finish the last few days on HackerRank, as recommended by a friend. Ready to finish strong! 💪
