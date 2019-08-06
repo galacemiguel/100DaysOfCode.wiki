@@ -84,3 +84,11 @@ But have been neglecting to surrender to the discomfort, and then, the growth I 
 P.S.
 
 I finished the Clone Graph problem and will finish the last few days on HackerRank, as recommended by a friend. Ready to finish strong! 💪
+
+### Day 70
+
+Made the switch to HackerRank today and wow, it feels like a breath of fresh air!
+
+I feel like it was meant to be because I immediately received a notification inviting me to join their 30 Days of Code challenge, which is precisely how many days I have left for this! It seems to be a back-to-basics set of problems though, so I will likely deviate from it soon. 😅 However, I did solve their first task, then tried to familiarize myself with the HackerRank website.
+
+Excited for the last few days to come! Bring it on! 😤
