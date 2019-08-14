@@ -21,3 +21,11 @@ Went for a [Medium difficulty problem](https://www.hackerrank.com/challenges/spa
 The problem sounds simple enough. Given two lists, one of `strings` and another of `queries`, determine how many times items in `queries` occur in `strings`. The naive solution would be to iterate over `strings` in a loop over `queries` (or vice versa) while populating a result list as you went along. That would be wasteful however and, if we were to denote `s` and `q` to mean the sizes of `strings` and `queries` respectively, we would be left with an algorithm running in _O(sq)_ time.
 
 Solving the problem with a hash map will give you a solution that can scale much better and that will run only up to _O(s)_ or _O(q)_ time.
+
+### Day 74
+
+Another Medium difficulty problem. And a more difficult one which I consciously sought.
+
+This one is called [New Year Chaos](https://www.hackerrank.com/challenges/new-year-chaos/problem) and it looks to be a kind of pathfinding problem. Proud I'm now able to recognize an approach to solving these kinds of problems fairly quickly. It would definitely not have come as quickly to me before all this. Right now I'm looking at a DFS solution, but I suspect that that will not be sufficient for 100% completion. I might have to resort to a smarter pathfinding algorithm, but I will satisfy myself with implementing the latter for now.
+
+So far have just brainstormed a possible solution and written the input-parsing code and solution code. Haven't tried running let alone debugging it yet. Future Guigi can take care of the hard part! :joy:
