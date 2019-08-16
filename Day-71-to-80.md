@@ -29,3 +29,11 @@ Another Medium difficulty problem. And a more difficult one which I consciously 
 This one is called [New Year Chaos](https://www.hackerrank.com/challenges/new-year-chaos/problem) and it looks to be a kind of pathfinding problem. Proud I'm now able to recognize an approach to solving these kinds of problems fairly quickly. It would definitely not have come as quickly to me before all this. Right now I'm looking at a DFS solution, but I suspect that that will not be sufficient for 100% completion. I might have to resort to a smarter pathfinding algorithm, but I will satisfy myself with implementing the latter for now.
 
 So far have just brainstormed a possible solution and written the input-parsing code and solution code. Haven't tried running let alone debugging it yet. Future Guigi can take care of the hard part! :joy:
+
+### Day 75
+
+Naturally, my code didn't compile right away (as it never does). 😂 But I worked through all the syntax errors and now have a running algorithm (yay!).
+
+I do, of course, still have logic errors to deal with though. Been debugging for about an hour and I can now see the main point of failure. I had just been going through one path up to the very end and forgot to add the other possible paths to explore at every iteration. Not really sure what I was thinking there. 🤦‍♂ I should be doing DFS!
+
+Also still have some cleaning up to do with my code. Will definitely make things more understandable when I get to it again.
