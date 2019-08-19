@@ -37,3 +37,11 @@ Naturally, my code didn't compile right away (as it never does). 😂 But I work
 I do, of course, still have logic errors to deal with though. Been debugging for about an hour and I can now see the main point of failure. I had just been going through one path up to the very end and forgot to add the other possible paths to explore at every iteration. Not really sure what I was thinking there. 🤦‍♂ I should be doing DFS!
 
 Also still have some cleaning up to do with my code. Will definitely make things more understandable when I get to it again.
+
+### Day 76
+
+Finally got DFS implemented!
+
+Running into timeout issues though. 😢 Guessing I won't be able to settle for just a blind DFS. Might have to go for something using a heuristic function, which, if memory of my class from 2nd year serves, is a means by which our algorithm can determine the "closeness" of its current output to the target. So instead of blindly picking one path over another, it can look at several options, determine which is most promising, then opt for that path and repeat!
+
+Will look at how to implement A*, then apply that to this problem. Excited because this all makes so much more sense to me now than it did before. CS isn't such a mystery after all! 💪
